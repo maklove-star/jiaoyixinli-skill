@@ -1,0 +1,13 @@
+# 原始 PDF（版权/体积原因不入库）
+*.pdf
+
+# 另一本书的蒸馏产物（与本仓库主题无关）
+books/the-happiness-hypothesis/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
